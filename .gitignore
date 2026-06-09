@@ -1,0 +1,155 @@
+# ─────────────────────────────────────────────────────
+#  .gitignore — Breast Cancer Detection ML Project
+#  Python | Machine Learning | Data Science
+# ─────────────────────────────────────────────────────
+
+# ── Python ────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+*.pyo
+
+# ── Virtual Environments ──────────────────────────────
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.python-version
+
+# ── Distribution / Packaging ─────────────────────────
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ── Jupyter Notebooks ─────────────────────────────────
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+*.ipynb_meta
+
+# ── ML / Data Science Artifacts ──────────────────────
+# Trained model files (large binaries)
+models/*.pkl
+models/*.h5
+models/*.hdf5
+models/*.pb
+models/*.pt
+models/*.pth
+models/*.onnx
+models/*.joblib
+
+# Keep model directory structure
+!models/.gitkeep
+!models/README.md
+
+# Large datasets (keep directory, ignore raw data files)
+data/raw/*.csv
+data/raw/*.xlsx
+data/raw/*.json
+data/raw/*.zip
+data/raw/*.gz
+data/processed/*.csv
+data/processed/*.npy
+data/processed/*.npz
+
+# Keep data directory structure
+!data/raw/.gitkeep
+!data/raw/README.md
+!data/processed/.gitkeep
+!data/processed/README.md
+
+# ── IDE / Editor ──────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+*.sublime-project
+*.sublime-workspace
+
+# ── OS Files ─────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ── Testing ───────────────────────────────────────────
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+htmlcov/
+
+# ── Logs & Outputs ────────────────────────────────────
+*.log
+logs/
+outputs/
+*.out
+nohup.out
+runs/
+lightning_logs/
+wandb/
+mlruns/
+.mlflow/
+
+# ── Secrets & Config ──────────────────────────────────
+.env
+.env.local
+.env.*.local
+secrets.json
+secrets.yaml
+config/local.yaml
+*.key
+*.pem
+
+# ── Documentation Build ───────────────────────────────
+docs/_build/
+docs/build/
+site/
+
+# ── Streamlit ─────────────────────────────────────────
+.streamlit/secrets.toml
+
+# ── Temporary Files ───────────────────────────────────
+tmp/
+temp/
+*.tmp
+*.bak
+*.backup
+
+# ── Profiling ─────────────────────────────────────────
+*.prof
+*.lprof
